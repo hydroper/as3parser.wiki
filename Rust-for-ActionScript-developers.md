@@ -298,6 +298,10 @@ struct ExampleStruct;
 impl ExampleStruct {
     pub const EXAMPLE_CONST: &'static str = "Example string";
 }
+
+fn main() {
+    println!("{}", ExampleStruct::EXAMPLE_CONST);
+}
 ```
 
 Constants are expanded ("inlined") wherever used, while `static`s are single memory locations.
