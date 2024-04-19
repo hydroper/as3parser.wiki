@@ -1,6 +1,6 @@
 This ActionScript 3 parser is written in the Rust language, so all its modules are structured in a way specific to the Rust language.
 
-This article will highlight main differences you might see from using a parser written in ActionScript 3 and a parser written in Rust.
+This article will highlight main differences you might see from using a parser written in Java or ActionScript 3 and a parser written in Rust.
 
 # Cargo
 
