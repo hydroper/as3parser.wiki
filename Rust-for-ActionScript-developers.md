@@ -68,6 +68,33 @@ Based on explanations from the [Rust community](https://users.rust-lang.org):
 
 A mutable variable may be freely used as immutable variable. For example, `&mut T` implicitly converts to `&T`.
 
+# Cells
+
+There are cases where the Rust's mutability concept is limited. You may sometimes use `Cell<T>` or `RefCell<T>` instead to contain your `T` data.
+
+* Use `Cell` for stack resources.
+* Use `RefCell` for heap resources.
+
+```rust
+use std::cell::Cell;
+
+struct ExampleA {
+    x: Cell<f64>,
+}
+
+impl ExampleA {
+    pub fn new() -> Self {
+        Self {
+            x: Cell::new(0.0),
+        }
+    }
+
+    pub fn x(&self) -> f64 {
+        self.x.get()
+    }
+}
+```
+
 # Destructuring and Pattern Matching
 
 There are several ways to do pattern matching.
