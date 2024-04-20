@@ -48,3 +48,19 @@ Full source locations are retained for each attribute. For meta-data, the bracke
 A `NS::NAME` followed by either an annotatable directive or a block, is parsed as a `NormalConfigurationDirective`.
 
 It is called "normal" because there is another directive for conditional compilation, `configuration { ... }`, introduced by this parser, which supports if-else branches and specific conditional expressions.
+
+# E4X
+
+Ambiguities are properly resolved between qualified identifiers (`q::x`) and the filter operator.
+
+E4X is properly parsed, including the `InputElementXMLTag` and `InputElementXMLContent` input goals.
+
+# ECMAScript 4
+
+Most additional syntactic forms in the parser are ECMAScript 4 features:
+
+* Destructuring patterns (in variable bindings and assignment left-hand sides, such as `const { x } = o`)
+* `switch type`
+* Function type (`function(T1, T2=, ...[T]): T`)
+
+They are documented in the "New Syntax" document of his repository.
