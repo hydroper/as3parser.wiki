@@ -1,6 +1,4 @@
-This ActionScript 3 parser is written in the Rust language, so all its modules are structured in a way specific to the Rust language.
-
-This article will highlight main differences you might see from using a parser written in Java or ActionScript 3 and a parser written in Rust.
+This article is an introduction of the Rust language for ActionScript familiar people.
 
 # Cargo
 
@@ -349,4 +347,43 @@ The type of trait objects is indicated by the `dyn` keyword, allowed at certain 
 
 ```rust
 type T1<'a> = &'a dyn Trait1 + Trait2 + TraitN;
+```
+
+# Dynamic typing
+
+The `Any` trait emulates dynamic typing in a certain way. All types, except borrows in general, implement the `Any` type.
+
+```rust
+use std::any::Any;
+
+fn main() {
+    let o: Box<dyn Any> = Box::new(10.0);
+    if let Ok(_) = o.downcast::<f64>() {
+        println!("o is f64");
+    }
+}
+```
+
+# AS3 packages versus Rust modules
+
+Totally different:
+
+* Rust modules do not have the same "shadowing rules" as AS3 packages.
+* Items are lookuped in different ways. For example:
+  * A macro invokation only looks for macros
+  * A `x::y` statement only looks for a module `x` and either a submodule `y` or an enumeration's variant `y`.
+
+One common thing too is that the `Option`s variants (`Some` and `None`) as well as `Result` variants (`Ok` and `Err`) are imported lexically in the Rust's standard library (`std::prelude`).
+
+```rust
+// Equivalent
+Option::Some(v)
+Some(v)
+Option::None
+None
+
+Result::Ok(v)
+Ok(v)
+Result::Err(error)
+Err(error)
 ```
