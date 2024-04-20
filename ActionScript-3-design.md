@@ -33,3 +33,5 @@ There are certain things that, if adapted into ActionScript 3, would difficult t
 This parser includes more of ECMAScript 4 into ActionScript 3, making the language slightly more flexible.
 
 However, ECMAScript 4 proposed certain features that are difficult to support, such as `let(x) {...}` expressions, which affect the control flow of an activation, since they can use `break`, `continue`, and `return`; therefore, this project preferred not to bring these.
+
+Function types in the ES4 proposal are much simpler than these in TypeScript, therefore they are included in the project (excluding the `this` parameter).
