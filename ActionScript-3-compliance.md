@@ -63,4 +63,4 @@ Most additional syntactic forms in the parser are ECMAScript 4 features:
 * `switch type`
 * Function type (`function(T1, T2=, ...[T]): T`)
 
-They are documented in the "New Syntax" document of his repository.
+They are fully documented in the "New Syntax" document of this repository.
