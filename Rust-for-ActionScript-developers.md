@@ -187,7 +187,7 @@ impl ExampleTrait for Example1 {
 
 # Deriving Traits
 
-Traits may be
+Traits may be automatically implemented according to a structure or enumeration through the `#[derive(...)]` attribute.
 
 # Implementations
 
