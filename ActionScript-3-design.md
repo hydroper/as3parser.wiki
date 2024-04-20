@@ -24,6 +24,14 @@ An important relationship of the ActionScript source tree are the associated fil
 
 When you think of the ActionScript 3 language, you also have to associate MXML and CSS to the same compiler, otherwise the syntax highlighting, problems and autocompletion are wrong.
 
+# The Haxe language
+
+Haxe differs entirely from ActionScript 3 and its syntax is loosely based in it. Haxe is a language that acts as an "universal" language that embraces multiple languages into one with varying runtime behavior.
+
+Haxe fully strips E4X off, and maybe that's fine since XML is not commonly a demand data format. I find E4X beautiful, but its only issue is that it's limited to work solely with XML and not additional data formats such as JSON (unless you convert JSON to XML and vice-versa).
+
+Haxe is supported by a HaxeUI technology which I am not familiar with, but that is similiar to Flex, supporting HXML components. I'm not sure whether HXML is part of the Haxe compiler or whether it is handled by an external tool.
+
 # The ActionScript 3 language
 
 I like ActionScript 3 because of its readability in grammar.
