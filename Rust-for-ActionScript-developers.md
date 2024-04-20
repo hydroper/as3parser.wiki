@@ -404,7 +404,7 @@ Err(error)
 
 Macros appear in different flavours:
 
-* Function call macros (`your_macro!(...), `your_macro! [...]`, `your_macro! {...}`)
+* Function call macros (`your_macro!(...)`, `your_macro! [...]`, `your_macro! {...}`)
 * Attribute macros
 * Derive macros
 
