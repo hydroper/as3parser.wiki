@@ -1,1 +1,1 @@
-Welcome to the as3parser wiki!
+The AS3Parser wiki contains introductory articles in addition to the self-contained documentation in the repository.
