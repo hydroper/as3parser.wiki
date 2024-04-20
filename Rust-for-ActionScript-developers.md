@@ -33,6 +33,8 @@ let y = x;
 let z = x; // ERROR
 ```
 
+When matching a pattern in, for example, a `Rc<T>` value, you may want to invoke `.as_ref()`, which returns `&T` rather than `&Rc<T>`.
+
 # Borrowing and References
 
 Borrow types, or reference "ref" types, are interchangeable terms in Rust. The borrow type `&'my_lifetime T`, or simply `&T`, represents a reference to data `T` at the lifetime `'my_lifetime`.
