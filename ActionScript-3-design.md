@@ -35,3 +35,13 @@ This parser includes more of ECMAScript 4 into ActionScript 3, making the langua
 However, ECMAScript 4 proposed certain features that are difficult to support, such as `let(x) {...}` expressions, which affect the control flow of an activation, since they can use `break`, `continue`, and `return`; therefore, this project preferred not to bring these.
 
 Function types in the ES4 proposal are much simpler than these in TypeScript, therefore they are included in the project (excluding the `this` parameter).
+
+# The TypeScript language
+
+TypeScript is far complex than ActionScript 3, but, in difference to Haxe, it is well designed.
+
+The issue I see with TypeScript is that it difficultly fits into AVM2 and is more designed for the V8 engine, since most structural types in TypeScript, such as object types, are POJO (plain old JavaScript objects).
+
+I also think that TypeScript is used far differently from ActionScript 3; for example, React and JSX use a type model that is entirely different.
+
+TypeScript modules also work heavily differently from ActionScript 3 packages.
