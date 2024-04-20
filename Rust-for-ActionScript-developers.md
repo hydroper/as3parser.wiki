@@ -399,3 +399,22 @@ Ok(v)
 Result::Err(error)
 Err(error)
 ```
+
+# Macros
+
+Macros appear in different flavours:
+
+* Function call macros (`your_macro!(...), `your_macro! [...]`, `your_macro! {...}`)
+* Attribute macros
+* Derive macros
+
+Macros expand to different Rust code depending in the token sequence they receive.
+
+# Optional chaining
+
+Optional chaining may be emulated in Rust in different ways:
+
+* Using the nightly `try { ...}` block and the error propagation operator inside (`option?.m()?.x`).
+* Using methods such as `.map(|v| v * 2)` or `.and_then(|v| v.m())` in an `Option`.
+
+These techniques operate in `Option` and `Result` values.
