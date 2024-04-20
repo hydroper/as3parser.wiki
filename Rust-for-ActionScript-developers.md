@@ -163,7 +163,7 @@ enum Example {
 }
 ```
 
-* Use a trait. Traits are opaque data types that may be implemented by non opaque types (`struct`, `enum`, and primitive types). They are similiar to Java interfaces in certain ways.
+* Use a trait. Traits are non opaque data types that may be implemented by opaque types (`struct`, `enum`, and primitive types). They are similiar to Java interfaces in certain ways.
 
 ```rust
 trait ExampleTrait {
