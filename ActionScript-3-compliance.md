@@ -42,3 +42,9 @@ An attribute combination may only be valid when it meets one of the following co
 Meta-data always appear in the beginning of the attribute combination, although I've not tested whether they may appear in between other attributes in the Flex compiler.
 
 Full source locations are retained for each attribute. For meta-data, the brackets are excluded from the location.
+
+# Conditional compilation
+
+A `NS::NAME` followed by either an annotatable directive or a block, is parsed as a `NormalConfigurationDirective`.
+
+It is called "normal" because there is another directive for conditional compilation, `configuration { ... }`, introduced by this parser, which supports if-else branches and specific conditional expressions.
