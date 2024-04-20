@@ -305,3 +305,48 @@ fn main() {
 ```
 
 Constants are expanded ("inlined") wherever used, while `static`s are single memory locations.
+
+# Lambdas
+
+Example 1:
+
+```rust
+type F<'a> = &'a dyn Fn(f64) -> f64;
+
+let callback: F = & |a| a * 2.0;
+```
+
+Example 2:
+
+```rust
+fn m(callback: impl Fn(f64) -> f64) {
+    println!("Produced: {}", callback(10.0));
+}
+
+fn main() {
+    m(|a| a * 2.0);
+}
+```
+
+# Function types
+
+There are different function types in Rust:
+
+* `Fn(...)` or `Fn(...) -> T`
+* `FnMut(...)` or `FnMut(...) -> T`
+* `FnOnce(...)` or `FnOnce(...) -> T`
+* `fn(...)` or `fn(...) -> T`
+
+The first three of these are "traits". As you can see in the lambda examples, for a callback you often need a type parameter that implements `Fn(...) -> T`, or you receive the callback as a trait object (`&dyn T`, `Box<dyn T>, or `Rc<dyn T>`).
+
+The `fn(...)` type is ultra rare for us: it is a function pointer, which I myself never used.
+
+# Trait objects
+
+A trait object is a value that performs "type erasure", allowing to use dynamic dispatches in any value that implements a series of traits.
+
+The type of trait objects is indicated by the `dyn` keyword, allowed at certain contexts (such as `&dyn T` and  `Rc<dyn T>).
+
+```rust
+type T1<'a> = &'a dyn Trait1 + Trait2 + TraitN;
+```
