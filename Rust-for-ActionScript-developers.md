@@ -381,7 +381,7 @@ fn main() {
 Totally different:
 
 * Rust modules do not have the same "shadowing rules" as AS3 packages.
-* Items are lookuped in different ways. For example:
+* Items are looked up in different ways. For example:
   * A macro invokation only looks for macros
   * A `x::y` statement only looks for a module `x` and either a submodule `y` or an enumeration's variant `y`.
 
