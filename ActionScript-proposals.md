@@ -1,3 +1,7 @@
+# Syntax
+
+Miscellaneous listed [here](https://github.com/hydroper/as3parser/blob/master/docs/new-syntax.md).
+
 # Enumerations
 
 An enumeration is a final class defining a series of static constants that are instances of that class.
