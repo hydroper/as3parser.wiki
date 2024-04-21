@@ -1,0 +1,48 @@
+# Enumerations
+
+An enumeration is a final class defining a series of static constants that are instances of that class.
+
+An instance of an enumeration maps to a `String` and a `Number`.
+
+```as3
+Enum1("memberName")
+Enum1(0)
+
+Enum1.MEMBER_NAME.toString() // "memberName"
+Enum1.MEMBER_NAME.valueOf() // 0
+```
+
+An enumeration is not allowed to define a constructor.
+
+An enumeration defines an arbitrary set of properties, both static, and at the class prototype.
+
+Attributeless `const` definitions containing optional ASDoc comments, found within the `enum` block, define members of the enumeration. The initializer of a member is optional, and may be in one of the following forms.
+
+```plain
+StringLiteral
+numberConstant
+[StringLiteral, numberConstant]
+[numberConstant, StringLiteral]
+```
+
+If the `StringLiteral` is omitted, it is deduced as a conversion of the screaming-snake-case form of the constant name (`SCREAMING_SNAKE_CASE`) to a camel-case form (`camelCase`).
+
+If the `numberConstant` is omitted, it is deduced as the `valueOf()` of the previously defined member + 1, or `0`.
+
+It is a verify error if either the `StringLiteral` or `numberConstant` are duplicate across the members.
+
+```as3
+enum Enum1 {
+    const M1
+        , M2 = 1
+        , M3 = "m3"
+        , M4 = [12, "m4"]
+        , M5 = ["m5", 28],
+}
+```
+
+`Enum1.M1` returns an `Enum1` object where `toString() == "m1"` and `valueOf() == 0`.
+
+# POJO Classes
+
+[POJO classes proposal.](https://github.com/airsdk/Adobe-Runtime-Support/discussions/2152#discussioncomment-9179845)
