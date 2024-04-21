@@ -56,4 +56,28 @@ var k = Enum1("memberName");
 
 # POJO Classes
 
-[POJO classes proposal.](https://github.com/airsdk/Adobe-Runtime-Support/discussions/2152#discussioncomment-9179845)
+A POJO class is a class that may be initialized from an object initializer through direct type inference, and may be converted from and to POJO objects.
+
+A property is optional when it includes either null, undefined, or a default value (always the case in standard ActionScript 3.0).
+
+A property would not be optional when it is of a non-nullable data type such as in the `T!` proposal, which excludes `null` from a reference.
+
+```as3
+[POJO]
+class MyPOJO {
+    var property: Number;
+}
+var o1: MyPOJO = {
+    property: 10,
+};
+var o2 : * = MyPOJO({
+    property: 10,
+})
+
+// Conversion to POJO
+var o3: Object = POJO(o1);
+```
+
+This proposal implies that the call operator `T(...)` for type conversions passes `T` as the context type of the conversion argument.
+
+The call operator is required where a context accepts more than one type rather than only a specific POJO class.
