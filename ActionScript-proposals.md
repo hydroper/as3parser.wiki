@@ -47,6 +47,13 @@ enum Enum1 {
 
 `Enum1.M1` returns an `Enum1` object where `toString() == "m1"` and `valueOf() == 0`.
 
+Type inference occurs when a context expects exactly an enumeration and the expression is a `StringLiteral`, whose value is limited to match the `String` of an enumeration member.
+
+```as3
+var k : Enum1 = "memberName";
+var k = Enum1("memberName");
+```
+
 # POJO Classes
 
 [POJO classes proposal.](https://github.com/airsdk/Adobe-Runtime-Support/discussions/2152#discussioncomment-9179845)
