@@ -30,7 +30,7 @@ package foo.bar {
 Somewhere in a MXML file:
 
 ```xml
-<Bar qux="trace('Qux')"/>
+<fb:Bar xmlns:fb="foo.bar.*" qux="trace('Qux')"></fb:Bar>
 ```
 
 Event types (the `type` property of the `Event` object or subtype) take the convention of using static constants such as `XEvent.EVENT_CONSTANT = "eventConstant"`, rather than directly using a string literal, as opposed to the type inference model in TypeScript.
