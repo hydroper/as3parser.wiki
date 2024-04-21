@@ -58,6 +58,8 @@ var k = Enum1("memberName");
 
 A POJO (Plain Old JavaScript Object) class is a class that may be initialized from an object initializer through direct type inference, and may be converted from and to POJO objects.
 
+*Note: POJO classes are common for defining options that a method or constructor may receive.*
+
 A property is optional when it includes either null, undefined, or a default value (always the case in standard ActionScript 3.0).
 
 A property would not be optional when it is of a non-nullable data type such as in the `T!` proposal, which excludes `null` from a reference.
