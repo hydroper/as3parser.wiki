@@ -56,7 +56,7 @@ var k = Enum1("memberName");
 
 # Field Classes
 
-A field class is a class that may be initialized from an object initializer through direct type inference.
+A field class is a class containing the `[Field]` meta-data. Such a class may be initialized from an object initializer through direct type inference.
 
 *Note: field classes are common for defining options that a method or constructor may receive.*
 
