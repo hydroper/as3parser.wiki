@@ -59,19 +59,19 @@ impl Hash for Symbol {
     }
 }
 
-macro_rules! access_symbol {
+macro_rules! access {
     ($symbol:expr) => { $symbol.0.upgrade().unwrap().as_ref() };
 }
 
 impl Symbol {
     pub fn is_variable_slot(&self) -> bool {
-        matches!(access_symbol!(self), Symbol1::VariableSlot(_))
+        matches!(access!(self), Symbol1::VariableSlot(_))
     }
 }
 
 impl ToString for Symbol {
     fn to_string(&self) -> String {
-        match access_symbol!(self) {
+        match access!(self) {
             Symbol1::VariableSlot(_) => "a variable".into(),
             _ => "anything else".into(),
         }
