@@ -347,7 +347,7 @@ There are different function types in Rust:
 * `FnOnce(...)` or `FnOnce(...) -> T`
 * `fn(...)` or `fn(...) -> T`
 
-The first three of these are "traits". As you can see in the lambda examples, for a callback you often need a type parameter that implements `Fn(...) -> T`, or you receive the callback as a trait object (`&dyn T`, `Box<dyn T>, or `Rc<dyn T>`).
+The first three of these are "traits". As you can see in the lambda examples, for a callback you often need a type parameter that implements `Fn(...) -> T`, or you receive the callback as a trait object (`&dyn T`, `Box<dyn T>`, or `Rc<dyn T>`).
 
 The `fn(...)` type is ultra rare for us: it is a function pointer, which I myself never used.
 
