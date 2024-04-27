@@ -355,11 +355,22 @@ The `fn(...)` type is ultra rare for us: it is a function pointer, which I mysel
 
 A trait object is a value that performs "type erasure", allowing to use dynamic dispatches in any value that implements a series of traits.
 
-The type of trait objects is indicated by the `dyn` keyword, allowed at certain contexts (such as `&dyn T` and  `Rc<dyn T>).
+The type of trait objects is indicated by the `dyn` keyword, allowed at certain contexts (such as `&dyn T` and  `Rc<dyn T>`).
 
 ```rust
 type T1<'a> = &'a dyn Trait1 + Trait2 + TraitN;
 ```
+
+Note that not all traits are "object safe"; that is, not all Rust traits may be used as trait objects.
+
+If for example you need an `Any` that may be stringified, you will want to define a trait like:
+
+```rust
+pub trait Trait1: Any + ToString + 'static {
+}
+```
+
+The `'static` bound makes it so implementors of the `Trait1` are not allowed to contain non `'static` references, such as non `'static` borrows, making the `Trait1` trait "object safe", for use such as in `Rc<dyn Trait1>`.
 
 # Dynamic typing
 
