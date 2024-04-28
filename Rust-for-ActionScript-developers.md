@@ -335,6 +335,10 @@ fn m(callback: impl Fn(f64) -> f64) {
 
 fn main() {
     m(|a| a * 2.0);
+
+    // Use "move" to move captured variables into the callback
+    let x = 10;
+    m(move |a| x + a);
 }
 ```
 
