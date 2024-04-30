@@ -10,4 +10,4 @@ Define symbols for a semantic model with the help of the [SModel](https://lib.rs
 
 Attaching symbols to nodes is really simple.
 
-[Documentation](https://github.com/hydroper/as3parser/blob/master/docs/attaching-meaning.md).
+[Attaching Meaning](https://github.com/hydroper/as3parser/blob/master/docs/attaching-meaning.md)
