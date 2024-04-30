@@ -4,7 +4,7 @@ If you wish to create one, consider defining the semantic model first.
 
 # Modeling the Semantics
 
-Define symbols for a semantic model with the help of the [SModel](https://github.com/hydroper/rust.smodel) crate, which provides an arena-oriented inheritance symbol declaration with dynamic dispatch for Rust.
+Define symbols for a semantic model with the help of the [SModel](https://lib.rs/crates/smodel) crate, which provides an arena-oriented inheritance symbol declaration with dynamic dispatch for Rust.
 
 # Attaching Semantics to Nodes
 
