@@ -29,3 +29,9 @@ It is interesting to consider allowing project configurations in a dependency ma
 Here is the [Special Cases](compilers/special-cases.md) document.
 
 Here is the [IDE](compilers/ide.md) document.
+
+## IDE
+
+### Verification
+
+If the last verification fails due to any syntax errors, keep the semantic database and node tree from the last verification.
