@@ -26,7 +26,23 @@ HARMAN introduced additional forms of embedding data with encryption.
 
 ## Vector Data Type
 
-[Information](https://github.com/hydroper/as3parser/blob/0.3/docs/verifier/vector.md)
+The `Vector` class is treated in a special way for compatibility. The program or an external library defines the `__AS3__.vec.Vector` class and the verifier automatically turns it into a generic class with a type parameter.
+
+**Code generation**
+
+An ActionScript 3 compiler should generate a multiname for a `Vector` type with type arguments as follows:
+
+```plain
+TypeName(QName(PackageNamespace("__AS3__.vec"),"Vector")<QName(PackageNamespace(""),"Number")>)
+```
+
+An ActionScript 3 compiler should generate a `Class` object for a `Vector` type with type arguments as follows:
+
+```plain
+getlex QName(PackageNamespace("__AS3__.vec"),"Vector")
+getlex QName(PackageNamespace(""),"Number")
+applytype (1)
+```
 
 ## Namespaces
 
