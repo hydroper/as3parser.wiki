@@ -1,6 +1,6 @@
 # Syntax
 
-Miscellaneous listed [here](https://github.com/hydroper/as3parser/blob/master/docs/new-syntax.md).
+Miscellaneous listed [here](https://github.com/hydroper/as3parser/wiki/New-syntax).
 
 # Enumerations
 
