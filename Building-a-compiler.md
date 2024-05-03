@@ -26,9 +26,7 @@ It is interesting to consider allowing project configurations in a dependency ma
 
 ## Special Cases
 
-Here is the [Special Cases](compilers/special-cases.md) document.
-
-Here is the [IDE](compilers/ide.md) document.
+Here is the [Special Cases](https://github.com/hydroper/as3parser/wiki/Building-a-compiler:-special-cases) document.
 
 ## IDE
 
