@@ -77,3 +77,11 @@ if let Ok(value) = Rc::downcast::<DataType>(arg.clone()) {
     // value: Rc<DataType>
 }
 ```
+
+## Available IDs
+
+The following range of IDs may be already in use by the parser:
+
+* 1024-1499
+
+Any ID range out of this is safe to use for an application over AS3Parser.
