@@ -32,8 +32,8 @@ In Rust, to serialize data you generally use the `serde` package. Add it to your
 
 ```toml
 [dependencies]
-serde = { version = "1.0.192", features = ["rc", "derive"] }
-serde_json = "1.0.108"
+serde = { version = "1.0", features = ["rc", "derive"] }
+serde_json = "1.0"
 ```
 
 With this, you can serialize a node to a JSON with:
