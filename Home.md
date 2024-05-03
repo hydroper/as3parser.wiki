@@ -1,1 +1,3 @@
-The AS3Parser wiki contains introductory articles in addition to the self-contained documentation in the repository.
+Welcome to the AS3Parser wiki!
+
+Get started with [AS3Parser](https://github.com/hydroper/as3parser/wiki/Getting-started).
