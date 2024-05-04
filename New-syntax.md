@@ -305,6 +305,8 @@ import foons = foo.**;
 
 The package concatenation directive is expected solely in package blocks and is used to contribute the `public` namespaces and properties of a package or a package recursively to the enclosing package.
 
+The import specifier must be either `.*` or `.**`.
+
 ```
 package foo.ns {
     public += baz.util.*;
