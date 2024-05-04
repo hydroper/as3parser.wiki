@@ -294,8 +294,6 @@ Samsung HARMAN introduced a `f` suffix to the *NumericLiteral* productions.
 
 ## Recursive import
 
-*The following is going to be included in the parser soon.*
-
 ```
 import ns.**;
 import foons = foo.**;
@@ -303,7 +301,7 @@ import foons = foo.**;
 
 ## Package concatenation
 
-*The following is going to be included in the parser soon.*
+*The following syntax is not supported yet.*
 
 ```
 package foo.ns {
