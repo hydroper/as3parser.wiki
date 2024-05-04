@@ -294,6 +294,8 @@ Samsung HARMAN introduced a `f` suffix to the *NumericLiteral* productions.
 
 ## Recursive import
 
+The recursive import (`.**`) contributes not only the `public` namespace and accessible properties of a package to the current scope, but also all subpackages, in a recursive way.
+
 ```
 import ns.**;
 import foons = foo.**;
@@ -301,7 +303,7 @@ import foons = foo.**;
 
 ## Package concatenation
 
-*The following syntax is not supported yet.*
+The package concatenation directive is expected solely in package blocks and is used to contribute the `public` namespaces and properties of a package or a package recursively to the enclosing package.
 
 ```
 package foo.ns {
