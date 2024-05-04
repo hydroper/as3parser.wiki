@@ -230,10 +230,6 @@ type T1 = [E1, E2]
 ```
 import x = ns.y;
 
-// Open ns.* and set "ns1" to ns.*'s public namespace or
-// NamespaceSet(public, internal)
-// if enclosing package is equal
-// ti the aliased package
 import ns1 = ns.*;
 ns1::y
 ```
@@ -299,6 +295,8 @@ The recursive import (`.**`) contributes not only the `public` namespace and acc
 ```
 import ns.**;
 import foons = foo.**;
+
+foons::x
 ```
 
 ## Package concatenation
