@@ -129,3 +129,11 @@ Properties from imported packages, when fully qualified, shadow variable names i
 
 * The `Object` and `*` data types are fully dynamic, thus they may be mixed freely in operations, such as addition, property and query operators and iteration.
 * There are `dynamic` classes, which allow for dynamic property operations and iteration.
+
+## Proxy
+
+In case it is necessary, the `flash_proxy` namespace is defined as:
+
+```
+public namespace flash_proxy = "http://www.adobe.com/2006/actionscript/flash/proxy";
+```
