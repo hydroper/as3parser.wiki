@@ -54,18 +54,18 @@ var k : Enum1 = "memberName";
 var k = Enum1("memberName");
 ```
 
-# Option Set Classes
+# Options Classes
 
-An option set class is a class containing the `[OptionSet]` meta-data. Such a class may be initialized from an object initializer through direct type inference.
+An options class is a class containing the `[Options]` meta-data. Such a class may be initialized from an object initializer through direct type inference.
 
-*Note: option set classes are common for defining options that a method or constructor may receive.*
+*Note: options classes are common for defining options that a method or constructor may receive.*
 
 A property is optional when it includes either null, undefined, or a default value (always the case in standard ActionScript 3.0).
 
 A property would not be optional when it is of a non-nullable data type such as in the `T!` proposal, which excludes `null` from a reference.
 
 ```as3
-[OptionSet]
+[Options]
 class MyC1 {
     var property: Number;
 }
@@ -79,4 +79,4 @@ var o2 : * = MyC1({
 
 This proposal implies that the call operator `T(...)` for type conversions passes `T` as the context type of the conversion argument.
 
-The call operator is required where a context accepts more than one type rather than only a specific `[OptionSet]` class, such as `Object` or `*` typed variables.
+The call operator is required where a context accepts more than one type rather than only a specific `[Options]` class, such as `Object` or `*` typed variables.
