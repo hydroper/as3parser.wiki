@@ -39,7 +39,7 @@ An attribute combination may only be valid when it meets one of the following co
 * It is followed by the context keyword of an annotatable directive
 * It is followed by the reserved word of an annotatable directive.
 
-Meta-data always appear in the beginning of the attribute combination, although I've not tested whether they may appear in between other attributes in the Flex compiler.
+Meta-data always appear in the beginning of the attribute combination.
 
 Full source locations are retained for each attribute. For meta-data, the brackets are excluded from the location.
 
