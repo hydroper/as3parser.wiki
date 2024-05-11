@@ -329,16 +329,12 @@ let callback: F = & |a| a * 2.0;
 Example 2:
 
 ```rust
-fn m(callback: impl Fn(f64) -> f64) {
+fn m(callback: impl FnOnce(f64) -> f64) {
     println!("Produced: {}", callback(10.0));
 }
 
 fn main() {
     m(|a| a * 2.0);
-
-    // Use "move" to move captured variables into the callback
-    let x = 10;
-    m(move |a| x + a);
 }
 ```
 
@@ -351,7 +347,7 @@ There are different function types in Rust:
 * `FnOnce(...)` or `FnOnce(...) -> T`
 * `fn(...)` or `fn(...) -> T`
 
-The first three of these are "traits". As you can see in the lambda examples, for a callback you often need a type parameter that implements `Fn(...) -> T`, or you receive the callback as a trait object (`&dyn T`, `Box<dyn T>`, or `Rc<dyn T>`).
+The first three of these are "traits". As you can see in the lambda examples, for a callback you often need a type parameter that implements `FnOnce(...) -> T`, or you receive the callback as a trait object (`&dyn T`, `Box<dyn T>`, or `Rc<dyn T>`).
 
 The `fn(...)` type is ultra rare for us: it is a function pointer, which I myself never used.
 
