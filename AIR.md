@@ -34,3 +34,19 @@ Somewhere in a MXML file:
 ```
 
 Event types (the `type` property of the `Event` object or subtype) take the convention of using static constants such as `XEvent.EVENT_CONSTANT = "eventConstant"`, rather than directly using a string literal, as opposed to the type inference model in TypeScript.
+
+# Data binding
+
+The `[Bindable]` meta-data is used either at a class definition, at a setter definition, or at a variable definition, to auto dispatch a `PropertyChangeEvent` event after direct assignment to specific properties.
+
+It takes the forms:
+
+```
+[Bindable]
+[Bindable("eventName")]
+[Bindable(event="eventName")]
+```
+
+When applied to class, all variables or virtual slots are marked with a Bindable semantic using the event name `propertyChange`.
+
+When applied to a setter definition or variable definition, the slot is marked with a Bindable semantic using either the default event name `propertyChange` or the specified event name.
