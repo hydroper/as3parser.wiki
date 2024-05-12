@@ -141,36 +141,18 @@ switch type (o) {
 
 ## Configuration Directive
 
-`configuration { ... }` means conditional compilation with `if`, `else if` and `else` branches. A limited set of conditional expressions are valid and translate to a different syntactic construct:
+`configuration { ... }` is a new form of conditional compilation with `if`, `else if` and `else` branches.
+
+The conditions are restricted to be Boolean constants.
 
 ```
 configuration {
-    if (k=3) {
-        trace("k=3")
+    if (CONFIG::X > 10) {
+        trace("> 10")
     } else {
-        trace("k!=3")
+        trace("< 10")
     }
 }
-```
-
-Conditional expressions:
-
-```actionscript3
-// Check whether constant is "true"
-q::x
-x
-// Check whether constant is "v"
-k="v"
-k=v // QualifiedIdentifier == StringLiteral
-// Check whether constant is not "v"
-k!="v"
-k!=v // QualifiedIdentifier != StringLiteral
-
-x && y
-x || y
-
-(x)
-!x
 ```
 
 ## Parameterized Types
